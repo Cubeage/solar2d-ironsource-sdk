@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
-      - uses: SylphxAI/.github/.github/actions/plain-language@f9176dad2e49c6b99d75f1506fafac84632fe870
+      - uses: SylphxAI/.github/.github/actions/plain-language@fde3c9182af2cb886f1e07f332c6ba086290eaf8
         continue-on-error: true
 
   zh-hant:
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
-      - uses: SylphxAI/.github/.github/actions/zh-hant@e48f73367c3f873a1a6930c844d053ac22b32262
+      - uses: SylphxAI/.github/.github/actions/zh-hant@927cef7997b0f5c7a0a8923d8c75140cabbe0129
         continue-on-error: true
 
   self-hosted-runners:
@@ -40,4 +40,4 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       # #13: hosted labels fail only in private repositories, so this public
       # repository may build iOS on the free standard macOS image (owner#750).
-      - uses: Cubeage/.github/.github/actions/self-hosted-runners@237394dbee71aa1d07f00c60d5a1d69257fa3beb
+      - uses: Cubeage/.github/.github/actions/self-hosted-runners@82bd746976e32acf330d0d75ddcdc61b954038f2
