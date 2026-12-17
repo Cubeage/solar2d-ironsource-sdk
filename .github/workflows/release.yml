@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: run-store get android-plugin
-        uses: SylphxAI/.github/.github/actions/run-store@90d88da2d60dcd6a3884899c273dd3a7f975be17
+        uses: SylphxAI/.github/.github/actions/run-store@e9a226dadf199da702cae67611b22446912f7f57
         with:
           mode: get
           name: android-plugin
@@ -38,7 +38,7 @@ jobs:
           required: "true"
 
       - name: run-store get ios-plugin
-        uses: SylphxAI/.github/.github/actions/run-store@90d88da2d60dcd6a3884899c273dd3a7f975be17
+        uses: SylphxAI/.github/.github/actions/run-store@e9a226dadf199da702cae67611b22446912f7f57
         with:
           mode: get
           name: ios-plugin
